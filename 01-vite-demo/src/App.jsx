@@ -1,3 +1,5 @@
+//tarea 1 instalación de react, uso de componente, renderizar elementos en la interfaz
+
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
